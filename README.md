@@ -29,7 +29,7 @@ Senior Software Engineer at Squarespace working on Acuity Scheduling. I build fu
 
 ### What I work on
 
-- **Full-stack product engineering:** 9+ years building Acuity Scheduling in TypeScript, React, Vue, Angular, Node.js and PHP. Design-system migrations, accessibility fixes, and full feature rebuilds shipped behind feature flags.
+- **Full-stack product engineering:** 9+ years building web applications in TypeScript, React, Vue, Angular, Node.js and PHP. Design-system migrations, accessibility fixes, and full feature rebuilds shipped behind feature flags.
 - **Experimentation:** Built and shipped ~60 A/B, multivariate (A/B/C), and A/A tests across onboarding, pricing, and activation. Fixed shared bucketing and tracking bugs, and deleted losing variants once tests wrapped up.
 - **AI developer tooling:** Built agent skills, MCP setups, and workflow checks (code review, SonarQube preflight, PR splitting) across Claude Code, OpenCode, and Codex.
 
