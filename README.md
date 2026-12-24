@@ -12,7 +12,7 @@ Senior Software Engineer at Squarespace working on Acuity Scheduling. I build fu
   <a href="https://linkedin.com/in/iamsainikhil"><img src="https://img.shields.io/badge/-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="https://x.com/iamsainikhil12"><img src="https://img.shields.io/badge/-X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
   <a href="https://iamsainikhil.com/contact"><img src="https://img.shields.io/badge/-Contact-4FC3F7?style=for-the-badge&logo=maildotru&logoColor=white" alt="Contact" /></a>
-  <a href="https://blog.iamsainikhil.com"><img src="https://img.shields.io/badge/-Blog-FF5722?style=for-the-badge&logo=blogger&logoColor=white" alt="Blog" /></a>
+  <a href="https://iamsainikhil.com/blog"><img src="https://img.shields.io/badge/-Blog-FF5722?style=for-the-badge&logo=blogger&logoColor=white" alt="Blog" /></a>
 </p>
 
 <p align="center">
@@ -52,21 +52,21 @@ Senior Software Engineer at Squarespace working on Acuity Scheduling. I build fu
 ### Blog
 
 <p align="left">
-  <a href="https://blog.iamsainikhil.com"><img src="https://img.shields.io/badge/Read%20my%20blog-FF5722?style=for-the-badge&logo=blogger&logoColor=white" alt="Blog" /></a>
+  <a href="https://iamsainikhil.com/blog"><img src="https://img.shields.io/badge/Read%20my%20blog-FF5722?style=for-the-badge&logo=blogger&logoColor=white" alt="Blog" /></a>
 </p>
 
 <!-- BLOG:START -->
-- <a href="https://blog.iamsainikhil.com/article/immich-on-ugreen-nas-with-dockhand" target="_blank" rel="noopener noreferrer">Running Immich on a UGREEN NAS with Dockhand</a>
-- <a href="https://blog.iamsainikhil.com/article/build-a-blog-using-nextjs-and-prismic" target="_blank" rel="noopener noreferrer">Build a Blog using NextJS &amp; Prismic</a>
-- <a href="https://blog.iamsainikhil.com/article/serverless-functions-vercel" target="_blank" rel="noopener noreferrer">Serverless Functions on Vercel</a>
+- <a href="https://iamsainikhil.com/blog/immich-on-ugreen-nas-with-dockhand" target="_blank" rel="noopener noreferrer">Running Immich on a UGREEN NAS with Dockhand</a>
+- <a href="https://iamsainikhil.com/blog/build-a-blog-using-nextjs-and-prismic" target="_blank" rel="noopener noreferrer">Build a Blog with Next.js & Prismic</a>
+- <a href="https://iamsainikhil.com/blog/serverless-functions-vercel" target="_blank" rel="noopener noreferrer">Serverless Functions on Vercel</a>
 
 <details>
   <summary>More articles</summary>
   <ul>
-    <li><a href="https://blog.iamsainikhil.com/article/prismic-webhooks" target="_blank" rel="noopener noreferrer">Prismic Webhooks</a></li>
-    <li><a href="https://blog.iamsainikhil.com/article/build-a-blog-using-gatsby-and-prismic" target="_blank" rel="noopener noreferrer">Build a Blog using Gatsby &amp; Prismic</a></li>
-    <li><a href="https://blog.iamsainikhil.com/article/themes-using-theme-ui" target="_blank" rel="noopener noreferrer">Build custom themes using Theme UI</a></li>
-    <li><a href="https://blog.iamsainikhil.com/article/weather-react-app" target="_blank" rel="noopener noreferrer">Build a Weather Application Using React</a></li>
+    <li><a href="https://iamsainikhil.com/blog/prismic-webhooks" target="_blank" rel="noopener noreferrer">Automating Builds with Prismic Webhooks</a></li>
+    <li><a href="https://iamsainikhil.com/blog/build-a-blog-using-gatsby-and-prismic" target="_blank" rel="noopener noreferrer">Build a Blog with Gatsby & Prismic</a></li>
+    <li><a href="https://iamsainikhil.com/blog/themes-using-theme-ui" target="_blank" rel="noopener noreferrer">Build Custom Themes with Theme UI</a></li>
+    <li><a href="https://iamsainikhil.com/blog/weather-react-app" target="_blank" rel="noopener noreferrer">Build a Weather Dashboard with React</a></li>
   </ul>
 </details>
 <!-- BLOG:END -->

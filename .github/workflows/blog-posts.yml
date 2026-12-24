@@ -14,14 +14,14 @@ jobs:
           node-version: '24'
       - name: Fetch latest blog posts
         run: |
-          curl -sL "https://blog.iamsainikhil.com" -o blog.html
+          curl -sL "https://iamsainikhil.com/blog" -o blog.html
           node -e "
           const fs = require('fs');
           const content = fs.readFileSync('blog.html', 'utf8');
           const articles = new Map();
 
-          const urlRegex = /href=\"(\/article\/[^\"]+)\"/g;
-          const titleRegex = /<a[^>]*class=\"css-1svw4um\"[^>]*>([^<]+)<\/a>/g;
+          const urlRegex = /href=\"(\/blog\/[^\"]+)\"/g;
+          const titleRegex = /aria-label=\"([^\"]*), read note\"/g;
 
           const urls = [];
           let m;
@@ -31,7 +31,7 @@ jobs:
 
           const titles = [];
           while ((m = titleRegex.exec(content)) !== null) {
-              titles.push(m[1].trim());
+              titles.push(m[1].trim().replace(/&amp;/g, '&'));
           }
 
           for (let i = 0; i < urls.length; i++) {
@@ -53,13 +53,13 @@ jobs:
           let newSection = start + '\n';
           for (const [url, title] of top) {
               const escapedTitle = title.replace(/\"/g, '&quot;');
-              newSection += '- <a href=\"https://blog.iamsainikhil.com' + url + '\" target=\"_blank\" rel=\"noopener noreferrer\">' + escapedTitle + '</a>\n';
+              newSection += '- <a href=\"https://iamsainikhil.com' + url + '\" target=\"_blank\" rel=\"noopener noreferrer\">' + escapedTitle + '</a>\n';
           }
           if (rest.length > 0) {
               newSection += '\n<details>\n  <summary>More articles</summary>\n  <ul>\n';
               for (const [url, title] of rest) {
                   const escapedTitle = title.replace(/\"/g, '&quot;');
-                  newSection += '    <li><a href=\"https://blog.iamsainikhil.com' + url + '\" target=\"_blank\" rel=\"noopener noreferrer\">' + escapedTitle + '</a></li>\n';
+                  newSection += '    <li><a href=\"https://iamsainikhil.com' + url + '\" target=\"_blank\" rel=\"noopener noreferrer\">' + escapedTitle + '</a></li>\n';
               }
               newSection += '  </ul>\n</details>\n';
           }
