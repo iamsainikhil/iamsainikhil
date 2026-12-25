@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com/?lines=Senior%20Software%20Engineer%20%40%20Squarespace;Full-stack%2C%20experiments%2C%20and%20AI%20tooling;I%20build%2C%20I%20ship%2C%20I%20automate&font=Cabinet%20Grotesk&center=true&width=580&height=45&color=4FC3F7&vCenter=true&pause=1000&size=20" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com/?lines=Full-stack%2C%20experiments%2C%20and%20AI%20tooling;I%20build%2C%20I%20ship%2C%20I%20automate&font=Cabinet%20Grotesk&center=true&width=580&height=45&color=4FC3F7&vCenter=true&pause=1000&size=20" alt="Typing SVG" />
 </p>
 
 Senior Software Engineer at Squarespace working on Acuity Scheduling. I build full-stack web apps, run A/B experiments, and write tooling for AI coding agents. I keep code simple and predictable, and I treat AI as a tool I control, not one that controls me.
