@@ -200,9 +200,9 @@ Senior Software Engineer at Squarespace working on Acuity Scheduling. I build fu
 #### ⚡ Recent GitHub Activity
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#5](https://github.com/iamsainikhil/dev-agent-kit/pull/5) in [iamsainikhil/dev-agent-kit](https://github.com/iamsainikhil/dev-agent-kit)
-2. 🔀 Opened PR [#5](https://github.com/iamsainikhil/dev-agent-kit/pull/5) in [iamsainikhil/dev-agent-kit](https://github.com/iamsainikhil/dev-agent-kit)
-3. 🎉 Merged PR [#4](https://github.com/iamsainikhil/dev-agent-kit/pull/4) in [iamsainikhil/dev-agent-kit](https://github.com/iamsainikhil/dev-agent-kit)
-4. 🔀 Opened PR [#4](https://github.com/iamsainikhil/dev-agent-kit/pull/4) in [iamsainikhil/dev-agent-kit](https://github.com/iamsainikhil/dev-agent-kit)
-5. 🎉 Merged PR [#3](https://github.com/iamsainikhil/dev-agent-kit/pull/3) in [iamsainikhil/dev-agent-kit](https://github.com/iamsainikhil/dev-agent-kit)
+1. 🎉 Merged PR [#6](https://github.com/iamsainikhil/dev-agent-kit/pull/6) in [iamsainikhil/dev-agent-kit](https://github.com/iamsainikhil/dev-agent-kit)
+2. 🔀 Opened PR [#6](https://github.com/iamsainikhil/dev-agent-kit/pull/6) in [iamsainikhil/dev-agent-kit](https://github.com/iamsainikhil/dev-agent-kit)
+3. 🎉 Merged PR [#5](https://github.com/iamsainikhil/dev-agent-kit/pull/5) in [iamsainikhil/dev-agent-kit](https://github.com/iamsainikhil/dev-agent-kit)
+4. 🔀 Opened PR [#5](https://github.com/iamsainikhil/dev-agent-kit/pull/5) in [iamsainikhil/dev-agent-kit](https://github.com/iamsainikhil/dev-agent-kit)
+5. 🎉 Merged PR [#4](https://github.com/iamsainikhil/dev-agent-kit/pull/4) in [iamsainikhil/dev-agent-kit](https://github.com/iamsainikhil/dev-agent-kit)
 <!--END_SECTION:activity-->
